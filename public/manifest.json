@@ -1,0 +1,26 @@
+{
+  "short_name": "니나노",
+  "name": "니나노 — 광고 보고 돈 벌기",
+  "description": "터치 미션으로 광고 보고 즉시 적립! 니나노와 함께 스마트하게 돈 버세요.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#FF6B35",
+  "background_color": "#FFF8F0",
+  "lang": "ko",
+  "categories": ["finance", "lifestyle"]
+}
